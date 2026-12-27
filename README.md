@@ -3,14 +3,14 @@
 Enter a Chess.com or Lichess username. KLIMATE reads up to a year of your public games, finds your three main
 openings as White and as Black, and teaches them to you:
 
-![Home screen](docs/screenshots/1-home.jpg)
-
 - **Your own openings, fixed.** Stockfish checks the moves you usually play. Sound moves stay (nothing to relearn);
   only the moves that cost you points are replaced, and the lesson says why.
 - **Today's lesson.** Due reviews first, then one new lesson: one opening, about five positions. Each position:
   the idea, your move (pick it), why it is right and why your old move was punished, and how the line goes on.
 - **Your six openings** with a mastery bar each; open any of them for a lesson now.
 - **Your latest games** checked against your lines, and the positions where you left them to practise.
+
+![Home screen](docs/screenshots/1-home.jpg)
 
 Progress is kept in your browser (and in the page address); there are no accounts.
 
